@@ -34,5 +34,5 @@ Then open http://localhost:8000.
 
 ## Sources and notes
 
-- Scripture text: King James Version (Authorized Version), public domain outside the United Kingdom.
+- Scripture text: King James Version (Authorized Version), public domain outside the United Kingdom. Text taken from [christianity.com](https://www.christianity.com/bible/kjv/judges/); that site's section headings are not included.
 - Character profiles, incident summaries, and chapter summaries are paraphrases written for this site. Each statement cites the verse it comes from, and nothing is included that the text does not state.
